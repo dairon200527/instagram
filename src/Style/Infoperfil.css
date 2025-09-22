@@ -1,0 +1,49 @@
+.perfil-container {
+  display: flex;
+  background-color: #000000;
+  height: 100vh;
+}
+
+/* el contenedor del perfil ocupa el resto */
+.info-perfil {
+  flex: 1;
+  background-color: #000000;
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  font-family: cursive;
+  justify-content: flex-start; /* empieza desde arriba */
+  align-items: center;
+  text-align: center;
+}
+
+/* Imagen circular */
+.info-perfil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.info-perfil button {
+  margin: 10px 0;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #a099ee;
+  color: white;
+  cursor: pointer;
+}
+
+.info-perfil h2 {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.info-perfil p {
+  color: #aaa;
+  font-size: 16px;
+}
